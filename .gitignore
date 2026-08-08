@@ -1,0 +1,23 @@
+# Exclude raw data files, installers, and archives
+*.xlsx
+*.zip
+*.exe
+*.csv
+
+# Explicitly ignore unzipped data folders
+online+retail/
+online_retail/
+
+# Exception: Keep only the small sample dataset
+!data/sample_data.csv
+
+# Python environment & IDE cache files
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
